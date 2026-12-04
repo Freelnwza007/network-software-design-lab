@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Server 1",
+        "host": "example.com",
+        "port": 80
+    },
+    {
+        "name": "Server 2",
+        "host": "example.org",
+        "port": 9999
+    },
+    {
+        "name": "Server 3",
+        "host": "host-ปลอม.local",
+        "port": 80
+    }
+]
